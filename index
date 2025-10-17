@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pahami dan Cegah Anoreksia</title>
+    <style>
+        /* Tema warna baru: Gradasi biru muda (#87CEEB ke #DDA0DD), Ungu (#BA55D3), Gradasi putih ke pink muda (#FFE4E6), dan Teks Pink (#FF69B9) */
+        body {
+            font-family: 'Arial', sans-serif; /* Font modern untuk remaja */
+            background: linear-gradient(to bottom, #87CEEB, #DDA0DD); /* Gradasi biru muda ke ungu muda */
+            color: #FF69B9; /* Pink untuk teks utama */
+            margin: 0;
+            padding: 20px;
+            font-size: 16px; /* Ukuran font sedikit lebih besar untuk remaja */
+        }
+        
+        header {
+            background-color: #BA55D3; /* Ungu untuk aksen header */
+            color: #FFFFFF; /* Putih untuk teks di header */
+            padding: 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            position: relative; /* Untuk menambahkan ornamen */
+        }
+        
+        header::before {
+            content: '😊'; /* Ornamen lucu: Smiley di header */
+            font-size: 40px;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            color: #FF69B9; /* Pink untuk warna */
+        }
+        
+        nav {
+            background-color: #BA55D3; /* Ungu untuk navigasi */
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: #FF69B9; /* Pink untuk link */
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #FFFFFF;
+        }
+        
+        section {
+            background: linear-gradient(to bottom, #FFFFFF, #FFE4E6); /* Gradasi putih ke pink muda */
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: relative; /* Untuk ornamen */
+        }
+        
+        section::before {
+            content: '🌟'; /* Ornamen lucu: Bintang di setiap section */
+            font-size: 30px;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            color: #BA55D3; /* Ungu untuk warna */
+            animation: rotate 2s infinite linear; /* Animasi sederhana untuk kesenangan */
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        h1, h2 {
+            color: #FF69B9; /* Pink untuk judul */
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        button {
+            background-color: #BA55D3; /* Ungu untuk button */
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            color: #FFFFFF;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        
+        button:hover {
+            background-color: #FF69B9;
+            transform: scale(1.05);
+        }
+        
+        .quiz-container {
+            margin-top: 20px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.9), rgba(255, 228, 230, 0.9)); /* Gradasi putih transparan ke pink muda */
+            padding: 15px;
+            border-radius: 10px;
+        }
+        
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #FF69B9;
+        }
+        
+        .warning {
+            background-color: #BA55D3;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            color: #FFFFFF;
+            font-style: italic;
+        }
+        
+        /* Efek tambahan untuk remaja */
+        a, button {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>😊 Pahami dan Cegah Anoreksia</h1>
+        <p>Situs edukatif untuk meningkatkan kesadaran dan pencegahan anoreksia dengan cara yang menyenangkan!</p>
+    </header>
+    
+    <section id="kasus-anemia">
+        <h2>🌟 Kasus Terkait Anemia di Kalangan Remaja Indonesia</h2>
+        <p>Anemia sering dialami oleh remaja di Indonesia, terutama akibat kekurangan zat besi dan gizi buruk, dengan prevalensi sekitar 20-30% menurut data Kementerian Kesehatan. Hal ini bisa terkait dengan gangguan makan seperti anorexia, yang menyebabkan kekurangan nutrisi dan berisiko meningkatkan kasus anemia. Dengan pemahaman dini, kita bisa mencegah kedua kondisi ini untuk kesehatan yang lebih baik.</p>
+    </section>
+    
+    <nav>
+        <a href="#pengantar">Pengantar</a>
+        <a href="#apa-itu">Apa Itu Anoreksia?</a>
+        <a href="#pencegahan">Pencegahan</a>
+        <a href="#kesadaran">Kesadaran</a>
+        <a href="#quiz-edukasi">Kuis Edukasi</a>
+        <a href="#self-assessment">Self-Assessment untuk Remaja</a>
+    </nav>
+    
+    <section id="pengantar">
+        <h2>😊 Pengantar</h2>
+        <p>Anoreksia nervosa adalah gangguan makan yang serius di mana seseorang memiliki ketakutan berlebih terhadap kenaikan berat badan, sehingga membatasi asupan makanan secara ekstrem. Situs ini dirancang untuk memberikan informasi edukatif, membantu pencegahan, dan meningkatkan kesadaran. Ingat, kesehatan mental dan fisik Anda penting—jika Anda merasa khawatir, segera konsultasikan dengan profesional kesehatan.</p>
+    </section>
+    
+    <section id="apa-itu">
+        <h2>🌟 Apa Itu Anoreksia?</h2>
+        <p>Anoreksia adalah kondisi di mana seseorang memiliki pandangan negatif terhadap tubuhnya, sering kali disebabkan oleh faktor psikologis, sosial, atau genetik. Gejala umum meliputi:</p>
+        <ul>
+            <li>Penurunan berat badan yang drastis.</li>
+            <li>Ketakutan berlebih terhadap kenaikan berat badan.</li>
+            <li>Gangguan citra tubuh, seperti merasa gemuk meskipun sudah kurus.</li>
+            <li>Penyebabnya bisa dari tekanan sosial, masalah keluarga, atau pengaruh media.</li>
+        </ul>
+        <p>Pencegahan dimulai dengan pemahaman bahwa setiap tubuh unik dan sehat adalah prioritas utama.</p>
+    </section>
+    
+    <section id="pencegahan">
+        <h2>❤️ Pencegahan Anoreksia</h2>
+        <p>Untuk mencegah anoreksia, lakukan langkah-langkah berikut:</p>
+        <ul>
+            <li><strong>Promosikan citra tubuh positif:</strong> Terima diri Anda apa adanya dan hindari membandingkan dengan orang lain di media sosial.</li>
+            <li><strong>Makan seimbang:</strong> Konsumsi makanan bergizi dengan porsi yang tepat, dan jaga rutinitas olahraga yang sehat.</li>
+            <li><strong>Berkomunikasi:</strong> Bicarakan masalah dengan keluarga atau teman untuk mengurangi stres.</li>
+            <li><strong>Edukasi diri:</strong> Pelajari tentang kesehatan mental dan cari sumber daya tepercaya.</li>
+        </ul>
+        <p>Dengan pencegahan dini, kita bisa mengurangi risiko anoreksia dan menjalani hidup yang lebih bahagia.</p>
+    </section>
+    
+    <section id="kesadaran">
+        <h2>😊 Meningkatkan Kesadaran</h2>
+        <p>Cara menyadari anoreksia pada diri sendiri atau orang lain:</p>
+        <ul>
+            <li>Perhatikan perubahan perilaku, seperti menghindari makanan atau sering memeriksa berat badan.</li>
+            <li>Jika Anda atau seseorang mengalami gejala, segera cari bantuan dari psikolog atau dokter.</li>
+            <li>Ingat, anoreksia bisa diobati dengan terapi dan dukungan. Jangan ragu untuk berbagi cerita dengan orang terdekat.</li>
+        </ul>
+        <p>Sumber daya tambahan: Kunjungi <a href="https://www.who.int" target="_blank" style="color: #FF69B9;">WHO</a> atau konselor kesehatan mental lokal.</p>
+    </section>
+    
+    <section id="quiz-edukasi">
+        <h2>🌟 Kuis Edukasi: Tes Pengetahuan Anda!</h2>
+        <p>Jawab pertanyaan berikut untuk menguji pemahaman Anda tentang anoreksia. Klik "Submit" untuk melihat skor.</p>
+        <div class="quiz-container">
+            <form id="quizForm">
+                <p>1. Apa yang dimaksud dengan anoreksia?</p>
+                <label><input type="radio" name="q1" value="true"> Gangguan makan dengan ketakutan berlebih terhadap kenaikan berat badan.</label><br>
+                <label><input type="radio" name="q1" value="false"> Penyakit kulit yang disebabkan oleh kurang tidur.</label><br>
+                
+                <p>2. Bagaimana cara mencegah anoreksia?</p>
+                <label><input type="radio" name="q2" value="true"> Mempromosikan citra tubuh positif dan makan seimbang.</label><br>
+                <label><input type="radio" name="q2" value="false"> Menghindari makanan sama sekali.</label><br>
+                
+                <p>3. Apa gejala utama anoreksia?</p>
+                <label><input type="radio" name="q3" value="true"> Penurunan berat badan drastis dan gangguan citra tubuh.</label><br>
+                <label><input type="radio" name="q3" value="false"> Selalu merasa lapar dan makan berlebihan.</label><br>
+                
+                <button type="button" onclick="checkQuizEdukasi()">Submit</button>
+            </form>
+            <div id="resultEdukasi" class="result"></div>
+        </div>
+    </section>
+    
+    <section id="self-assessment">
+        <h2>❤️ Self-Assessment Anoreksia untuk Remaja</h2>
+        <div class="warning">
+            <p><strong>Peringatan:</strong> Kuis ini hanyalah alat edukasi sederhana dan TIDAK menggantikan diagnosis medis. Jika Anda merasa khawatir dengan jawaban Anda, segera bicarakan dengan orang tua, guru, atau profesional kesehatan. Tujuannya adalah untuk meningkatkan kesadaran, bukan untuk mendiagnosis.</p>
+        </div>
+        <p>Kuis ini membantu remaja mengevaluasi diri sendiri berdasarkan gejala umum anoreksia. Jawab dengan jujur menggunakan skala yang disediakan.</p>
+        <div class="quiz-container">
+            <form id="selfAssessmentForm">
+                <p>1. Seberapa sering Anda khawatir tentang berat badan atau bentuk tubuh Anda?</p>
+                <label><input type="radio" name="q1" value="4"> Selalu</label><br>
+                <label><input type="radio" name="q1" value="3"> Sering</label><br>
+                <label><input type="radio" name="q1" value="2"> Kadang</label><br>
+                <label><input type="radio" name="q1" value="1"> Jarang</label><br>
+                <label><input type="radio" name="q1" value="0"> Tidak Pernah</label><br>
+                
+                <p>2. Apakah Anda sering menghindari makanan tertentu karena takut gemuk?</p>
+                <label><input type="radio" name="q2" value="4"> Selalu</label><br>
+                <label><input type="radio" name="q2" value="3"> Sering</label><br>
+                <label><input type="radio" name="q2" value="2"> Kadang</label><br>
+                <label><input type="radio" name="q2" value="1"> Jarang</label><br>
+                <label><input type="radio" name="q2" value="0"> Tidak Pernah</label><br>
+                
+                <p>3. Seberapa sering Anda merasa tidak puas dengan penampilan tubuh Anda?</p>
+                <label><input type="radio" name="q3" value="4"> Selalu</label><br>
+                <label><input type="radio" name="q3" value="3"> Sering</label><br>
+                <label><input type="radio" name="q3" value="2"> Kadang</label><br>
+                <label><input type="radio" name="q3" value="1"> Jarang</label><br>
+                <label><input type="radio" name="q3" value="0"> Tidak Pernah</label><br>
+                
+                <p>4. Apakah Anda sering memeriksa berat badan atau ukuran tubuh Anda?</p>
+                <label><input type="radio" name="q4" value="4"> Selalu</label><br>
+                <label><input type="radio" name="q4" value="3"> Sering</label><br>
+                <label><input type="radio" name="q4" value="2"> Kadang</label><br>
+                <label><input type="radio" name="q4" value="1"> Jarang</label><br>
+                <label><input type="radio" name="q4" value="0"> Tidak Pernah</label><br>
+                
+                <p>5. Apakah Anda merasa stres atau cemas saat makan bersama orang lain?</p>
+                <label><input type="radio" name="q5" value="4"> Selalu</label><br>
+                <label><input type="radio" name="q5" value="3"> Sering</label><br>
+                <label><input type="radio" name="q5" value="2"> Kadang</label><br>
+                <label><input type="radio" name="q5" value="1"> Jarang</label><br>
+                <label><input type="radio" name="q5" value="0"> Tidak Pernah</label><br>
+                
+                <button type="button" onclick="checkSelfAssessment()">Submit</button>
+            </form>
+            <div id="resultSelfAssessment" class="result"></div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>❤️ &copy; 2023 Pahami dan Cegah Anoreksia. Dibuat untuk tujuan edukasi. Konsultasikan dengan profesional kesehatan untuk saran pribadi. Ayo, remaja! Mari kita pelajari lebih dalam tentang bagaimana menjaga tubuh yang ideal dan sehat, supaya kita bisa hidup bahagia, sehat, dan penuh percaya diri setiap hari. Mulailah sekarang untuk perubahan positif! 😊</p>
